@@ -1,0 +1,33 @@
+{
+  "company": "Sun Pharmaceutical Industries Limited",
+  "scrip_code": "524715",
+  "nse_symbol": "SUNPHARMA",
+  "quarter": "",
+  "call_date": "2026-11-26",
+  "source": "NSE",
+  "source_url": "https://nsearchives.nseindia.in/corporate/SUNPHARMA456_26112026195823_IntimationSE20261126_Investor_Presenatation_Nov2026_Signed.pdf",
+  "tldr": [
+    "Sun Pharmaceutical Industries Limited",
+    "Western Express Highway,  Goregaon (E),",
+    "Tel.: (91-22)  4324 4324 Fax.: (91-22) 4324 4343",
+    "Email: secretarial@sunpharma.com"
+  ],
+  "management_commentary": [
+    "© Sun Pharmaceutical Industries Limited. All Rights Reserved.",
+    "In combination with methylprednisolone for the treatment of patients with metastatic",
+    "castration-resistant prostate cancer (CRPC).",
+    "• YONSA® was shown in clinical studies to be an effective form of abiraterone acetate,",
+    "• India: 12, US : 3, Bangladesh: 2",
+    "• Canada, Hungary, Israel, South Africa, Malaysia, Romania, Egypt, Nigeria, Morocco"
+  ],
+  "guidance": [],
+  "segment_performance": [],
+  "key_metrics": [],
+  "notable_qa": [],
+  "risks": [],
+  "grounding": {
+    "overall_sentiment": "Constructive",
+    "guidance_tone": "Not Provided",
+    "grounding_note": "Heuristically extracted and grounded directly in transcript speaker excerpts."
+  }
+}

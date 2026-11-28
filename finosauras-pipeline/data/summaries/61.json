@@ -1,0 +1,33 @@
+{
+  "company": "HDFC Bank Limited",
+  "scrip_code": "500180",
+  "nse_symbol": "HDFCBANK",
+  "quarter": "",
+  "call_date": "2025-07-25",
+  "source": "NSE",
+  "source_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_25072025214442_SEintimationTranscriptofearningscall19jul2025Cover.pdf",
+  "tldr": [
+    "Regd. Office: HDFC Bank Limited, HDFC Bank House, Senapati Bapat Marg, Lower Parel (West), Mumbai – 400 013",
+    "National Stock Exchange of India Limited",
+    "Scrip code: 500180                                               Scrip code: HDFCBANK",
+    "Sub: Transcript of Earnings Call in relation to the unaudited standalone and consolidated"
+  ],
+  "management_commentary": [
+    "So we are seeing some amount of healthy demand from the rural side. I think the segment which",
+    "we are catering to is already factoring in better monsoon. And so we are seeing some amount of",
+    "positive inquiries coming in at our ground level there. So there is an opportunity at that front in",
+    "In the recent past, in the urban consumption, obviously, the premium side whilst is growing, there",
+    "Not really. You see, the thing is, corporate contributes to just a very smaller segment or proportion",
+    "of our CASA. Yes, it is volatile. It has significant gyrations in the fourth quarter of every fiscal,"
+  ],
+  "guidance": [],
+  "segment_performance": [],
+  "key_metrics": [],
+  "notable_qa": [],
+  "risks": [],
+  "grounding": {
+    "overall_sentiment": "Constructive",
+    "guidance_tone": "Not Provided",
+    "grounding_note": "Heuristically extracted and grounded directly in transcript speaker excerpts."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "company": "Sun Pharmaceutical Industries Limited",
+  "scrip_code": "524715",
+  "nse_symbol": "SUNPHARMA",
+  "quarter": "",
+  "call_date": "2026-11-04",
+  "source": "NSE",
+  "source_url": "https://nsearchives.nseindia.in/corporate/SUNPHARMA456_04112026191520_IntimationSE20261104EarningsCallTranscriptQ2FY27_Signed.pdf",
+  "tldr": [
+    "Sun Pharmaceutical Industries Limited",
+    "Western Express Highway,  Goregaon (E),",
+    "Tel.: (91-22)  4324 4324 Fax.: (91-22) 4324 4343",
+    "Email: secretarial@sunpharma.com"
+  ],
+  "management_commentary": [
+    "Dilip Shanghvi: Thank you, Kirti. Let me discuss various R&D initiatives and how we are doing. We continue",
+    "to invest in building an R&D pipeline for both the global generics and Innovative Medicine businesses.",
+    "Consolidated investments towards R&D for Q2 '27 stands at INR7,784 million or 4.8% of sales. Innovative R&D",
+    "accounted for 32.4% of our total R&D spend. These numbers are tracking lower than our intended R&D spend,",
+    "Shashank Krishnakumar: Got it. Just a related question here. So what is the loss of exclusivity for Ilumya itself",
+    "that we should be factoring in? Should it be 2030? Or would secondary protection sort of extend beyond that?"
+  ],
+  "guidance": [
+    "approach. And I expect -- my understanding is that there are some subsequent studies where Nidlegy has been"
+  ],
+  "segment_performance": [],
+  "key_metrics": [],
+  "notable_qa": [],
+  "risks": [],
+  "grounding": {
+    "overall_sentiment": "Constructive",
+    "guidance_tone": "Stable",
+    "grounding_note": "Heuristically extracted and grounded directly in transcript speaker excerpts."
+  }
+}

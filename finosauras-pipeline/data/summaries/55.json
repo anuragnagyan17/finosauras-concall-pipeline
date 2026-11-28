@@ -1,0 +1,33 @@
+{
+  "company": "HDFC Bank Limited",
+  "scrip_code": "500180",
+  "nse_symbol": "HDFCBANK",
+  "quarter": "",
+  "call_date": "2026-04-24",
+  "source": "NSE",
+  "source_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_24042026154113_SEintimationTranscriptofearningscall18April2026.pdf",
+  "tldr": [
+    "Regd. Office: HDFC Bank Limited, HDFC Bank House, Senapati Bapat Marg, Lower Parel (West), Mumbai – 400 013",
+    "National Stock Exchange of India Limited",
+    "Scrip code: 500180                                               Scrip code: HDFCBANK",
+    "Sub: Transcript of Earnings Call in relation to the audited standalone and consolidated financial"
+  ],
+  "management_commentary": [
+    "Hi. I just have a few questions. Firstly, in terms of growth next year, what would be the key drivers?",
+    "So first of all, where do you see your growth? You said possibly above sector. So what could that",
+    "be? What range could that be? And then corporate growth has been a good driver, I guess, for",
+    "everyone for the fourth quarter, and that's partly to do with yields as well. So do you see corporate",
+    "Srinivasan Vaidyanathan:  So let me talk about what you ascribed to the borrowings mix changing. But yes, changing of the",
+    "borrowings mix is a favorable item where costs that are higher, essentially the spreads that you"
+  ],
+  "guidance": [],
+  "segment_performance": [],
+  "key_metrics": [],
+  "notable_qa": [],
+  "risks": [],
+  "grounding": {
+    "overall_sentiment": "Constructive",
+    "guidance_tone": "Not Provided",
+    "grounding_note": "Heuristically extracted and grounded directly in transcript speaker excerpts."
+  }
+}

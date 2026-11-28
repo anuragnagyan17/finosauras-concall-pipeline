@@ -1,0 +1,36 @@
+{
+  "company": "Sun Pharmaceutical Industries Limited",
+  "scrip_code": "524715",
+  "nse_symbol": "SUNPHARMA",
+  "quarter": "",
+  "call_date": "2026-05-29",
+  "source": "NSE",
+  "source_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_29052026195722_SEintimationTranscript.pdf",
+  "tldr": [
+    "Sun Pharmaceutical Industries Limited",
+    "Western Express Highway,  Goregaon (E),",
+    "Tel.: (91-22)  4324 4324 Fax.: (91-22) 4324 4343",
+    "Email: secretarial@sunpharma.com"
+  ],
+  "management_commentary": [
+    "Kunal Dhamesha: Hi good evening and thank you for the opportunity. First question for Richard. If you could",
+    "share some initial print on UNLOXCYT launch, how has been the doctor's experience with the product? And",
+    "where is the product making its mark on efficacy, safety side? And a related question on that. Within the",
+    "competitive landscape, do you expect one of the competitors to kind of vacate the Part B channel eventually given",
+    "Thank you for the question. And you're right. The key focus for UNLOXCYT is continuing",
+    "to work with the, not just infusion centres, but the academic centres as well as the integrated health delivery"
+  ],
+  "guidance": [
+    "competitive landscape, do you expect one of the competitors to kind of vacate the Part B channel eventually given",
+    "systems. We're not providing guidance on specifically what number of accounts have or haven't signed contracts,"
+  ],
+  "segment_performance": [],
+  "key_metrics": [],
+  "notable_qa": [],
+  "risks": [],
+  "grounding": {
+    "overall_sentiment": "Constructive",
+    "guidance_tone": "Stable",
+    "grounding_note": "Heuristically extracted and grounded directly in transcript speaker excerpts."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "company": "HDFC Bank Limited",
+  "scrip_code": "500180",
+  "nse_symbol": "HDFCBANK",
+  "quarter": "",
+  "call_date": "2025-10-27",
+  "source": "NSE",
+  "source_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_27102025185000_Transcript.pdf",
+  "tldr": [
+    "Regd. Office: HDFC Bank Limited, HDFC Bank House, Senapati Bapat Marg, Lower Parel (West), Mumbai – 400 013",
+    "National Stock Exchange of India Limited",
+    "Scrip code: 500180                                               Scrip code: HDFCBANK",
+    "Sub: Transcript of Earnings Call in relation to the unaudited standalone and consolidated"
+  ],
+  "management_commentary": [
+    "Let me come in out here. It is obvious you are seeing this kind of a buildup of the capital ratios in the",
+    "recent past because the bank chose to slow down in FY'25. Now, we are on that upward trajectory.",
+    "You are right, all the potential regulatory changes will have a little bit of a benefit on the capital",
+    "ratios. But on the ECL side, I m not too sure because if you really look at it, the bank has a proven",
+    "So, thank you, Sashi. Without going through all the pointers that Sashi mentioned, I think one of the",
+    "advantages that we brought apart from changing the turnaround times was opening the segment to"
+  ],
+  "guidance": [],
+  "segment_performance": [],
+  "key_metrics": [],
+  "notable_qa": [],
+  "risks": [],
+  "grounding": {
+    "overall_sentiment": "Constructive",
+    "guidance_tone": "Not Provided",
+    "grounding_note": "Heuristically extracted and grounded directly in transcript speaker excerpts."
+  }
+}

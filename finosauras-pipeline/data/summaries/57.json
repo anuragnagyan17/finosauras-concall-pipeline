@@ -1,0 +1,33 @@
+{
+  "company": "HDFC Bank Limited",
+  "scrip_code": "500180",
+  "nse_symbol": "HDFCBANK",
+  "quarter": "",
+  "call_date": "2026-01-23",
+  "source": "NSE",
+  "source_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_23012026155630_SEintimationTranscriptofearningscall17_Jan_2026.pdf",
+  "tldr": [
+    "Regd. Office: HDFC Bank Limited, HDFC Bank House, Senapati Bapat Marg, Lower Parel (West), Mumbai – 400 013",
+    "National Stock Exchange of India Limited",
+    "Scrip code: 500180                                               Scrip code: HDFCBANK",
+    "Sub: Transcript of Earnings Call in relation to the unaudited standalone and consolidated financial"
+  ],
+  "management_commentary": [
+    "See, let me take this and maybe Srini and Kaizad can add into this if required. Kunal, if you recall,",
+    "we gave a broad range. Number 1 is there is no regulatory, what shall I say, benchmark or a",
+    "requirement to meet a loan deposit ratio.",
+    "Was it there as a bit of a nudge when the outlook was negative or when the system outlook was a",
+    "Srinivasan Vaidyanathan: In the economy, the growth momentum, yes, if you look at some of those indicators that we have",
+    "seen - take the crop cycle itself, very improved. The sowing cycle has improved over prior year,"
+  ],
+  "guidance": [],
+  "segment_performance": [],
+  "key_metrics": [],
+  "notable_qa": [],
+  "risks": [],
+  "grounding": {
+    "overall_sentiment": "Constructive",
+    "guidance_tone": "Not Provided",
+    "grounding_note": "Heuristically extracted and grounded directly in transcript speaker excerpts."
+  }
+}

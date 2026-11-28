@@ -1,0 +1,33 @@
+{
+  "company": "HDFC Bank Limited",
+  "scrip_code": "500180",
+  "nse_symbol": "HDFCBANK",
+  "quarter": "",
+  "call_date": "2026-03-19",
+  "source": "NSE",
+  "source_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_19032026221513_SEintimationTranscriptofearningscall19Mar2026.pdf",
+  "tldr": [
+    "Regd. Office: HDFC Bank Limited, HDFC Bank House, Senapati Bapat Marg, Lower Parel (West), Mumbai – 400 013",
+    "National Stock Exchange of India Limited",
+    "Scrip code: 500180                                               Scrip code: HDFCBANK",
+    "Sub: Transcript of Analyst/ investor call in relation to the intimation made by HDFC Bank Limited"
+  ],
+  "management_commentary": [
+    "Well, differences on minor issues do come up from time to time but there was nothing material",
+    "whatsoever, let me reassure you. In no Board meeting has there been any kind of a complete",
+    "differences of opinion or anything of that sort and the Board minutes will reflect that.",
+    "Relationship, I mean human beings are human beings, there will always be some relationship",
+    "Thank you for the opportunity. Two questions. One was just asked in terms of timelines for the",
+    "replacement because also wanted to clarify that you will have to appoint a new independent"
+  ],
+  "guidance": [],
+  "segment_performance": [],
+  "key_metrics": [],
+  "notable_qa": [],
+  "risks": [],
+  "grounding": {
+    "overall_sentiment": "Constructive",
+    "guidance_tone": "Not Provided",
+    "grounding_note": "Heuristically extracted and grounded directly in transcript speaker excerpts."
+  }
+}

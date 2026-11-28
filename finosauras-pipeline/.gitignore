@@ -1,0 +1,47 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environment Variables & Secrets (CRITICAL: Never commit .env)
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Virtual Environments
+.venv/
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# IDE & Editor Settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Test & Coverage artifacts
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# SQLite Database local state (schema initialized at runtime)
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+data/processed/*.txt
+
+# Keep raw PDFs and summaries samples in data/
+!data/raw/*.pdf
+!data/summaries/*.json
+!data/summaries/*.md

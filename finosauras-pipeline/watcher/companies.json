@@ -1,0 +1,32 @@
+[
+  {
+    "name": "HDFC Bank Limited",
+    "nse_symbol": "HDFCBANK",
+    "scrip_code": "500180",
+    "sector": "Banking & Financial Services"
+  },
+  {
+    "name": "Maruti Suzuki India Limited",
+    "nse_symbol": "MARUTI",
+    "scrip_code": "532500",
+    "sector": "Automobile"
+  },
+  {
+    "name": "Sun Pharmaceutical Industries Limited",
+    "nse_symbol": "SUNPHARMA",
+    "scrip_code": "524715",
+    "sector": "Pharmaceuticals & Healthcare"
+  },
+  {
+    "name": "Infosys Limited",
+    "nse_symbol": "INFY",
+    "scrip_code": "500209",
+    "sector": "Information Technology"
+  },
+  {
+    "name": "Hindustan Unilever Limited",
+    "nse_symbol": "HINDUNILVR",
+    "scrip_code": "500696",
+    "sector": "Fast-Moving Consumer Goods (FMCG)"
+  }
+]

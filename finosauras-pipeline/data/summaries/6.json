@@ -1,0 +1,35 @@
+{
+  "company": "HDFC Bank Limited",
+  "scrip_code": "500180",
+  "nse_symbol": "HDFCBANK",
+  "quarter": "",
+  "call_date": "2026-10-23",
+  "source": "NSE",
+  "source_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_23102026224657_SEintimationTranscriptofearningscall17oct2026.pdf",
+  "tldr": [
+    "Regd. Office: HDFC Bank Limited, HDFC Bank House, Senapati Bapat Marg, Lower Parel (West), Mumbai – 400 013",
+    "National Stock Exchange of India Limited",
+    "Scrip code: 500180                                               Scrip code: HDFCBANK",
+    "Sub: Transcript of Earnings Call in relation to the unaudited standalone and consolidated financial"
+  ],
+  "management_commentary": [
+    "Thank you very much. We will now begin the question-and-answer session. First question is from",
+    "the line of Mahrukh Adajania from Tara Capital Partners. Please go ahead.",
+    "Yes, hi. Good evening. Thank you, Sashi, for all the guidance and interactions. Thanks a lot and",
+    "congratulations, Anup. I had a few questions on the results. Firstly, Sashi, you did outline the",
+    "Srinivasan Vaidyanathan: I'll start, and, Sashi, you want to jump in, you do that. One is that the floating rate book is",
+    "approximately 70% of the total book. And so, the 25 basis points change that has happened in"
+  ],
+  "guidance": [
+    "Yes, hi. Good evening. Thank you, Sashi, for all the guidance and interactions. Thanks a lot and"
+  ],
+  "segment_performance": [],
+  "key_metrics": [],
+  "notable_qa": [],
+  "risks": [],
+  "grounding": {
+    "overall_sentiment": "Constructive",
+    "guidance_tone": "Stable",
+    "grounding_note": "Heuristically extracted and grounded directly in transcript speaker excerpts."
+  }
+}

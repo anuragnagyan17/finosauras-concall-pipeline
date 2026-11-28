@@ -1,0 +1,33 @@
+{
+  "company": "HDFC Bank Limited",
+  "scrip_code": "500180",
+  "nse_symbol": "HDFCBANK",
+  "quarter": "",
+  "call_date": "2026-07-24",
+  "source": "NSE",
+  "source_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_24072026154746_SEintimationTranscriptofearningscall18jul2026.pdf",
+  "tldr": [
+    "Regd. Office: HDFC Bank Limited, HDFC Bank House, Senapati Bapat Marg, Lower Parel (West), Mumbai – 400 013",
+    "National Stock Exchange of India Limited",
+    "Scrip code: 500180                                               Scrip code: HDFCBANK",
+    "Sub: Transcript of Earnings Call in relation to the unaudited standalone and consolidated financial"
+  ],
+  "management_commentary": [
+    "Srinivasan Vaidyanathan: Yes. I'll first talk about the branch as such, right, from a branch vintage model. Yes, about close",
+    "to 40% of the branches are less than 5 years and yes, those time period that you mentioned, we did",
+    "make a significant addition to branches. If you look at the per branch metrics, we are about INR",
+    "330 crores per branch currently. And if you go back to the FY’23 time period, we were INR 266",
+    "And as Srini had alluded, obviously there has been a significant change in the household savings",
+    "pattern over the last three years more so. So, what are we trying to do? We're trying to see how we"
+  ],
+  "guidance": [],
+  "segment_performance": [],
+  "key_metrics": [],
+  "notable_qa": [],
+  "risks": [],
+  "grounding": {
+    "overall_sentiment": "Constructive",
+    "guidance_tone": "Not Provided",
+    "grounding_note": "Heuristically extracted and grounded directly in transcript speaker excerpts."
+  }
+}

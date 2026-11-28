@@ -1,0 +1,35 @@
+{
+  "company": "Infosys Limited",
+  "scrip_code": "500209",
+  "nse_symbol": "INFY",
+  "quarter": "",
+  "call_date": "2026-10-28",
+  "source": "NSE",
+  "source_url": "https://nsearchives.nseindia.in/corporate/Infosys_28102026173824_SE_filing_Earnings_call_transcript.pdf",
+  "tldr": [
+    "NATIONAL STOCK EXCHANGE OF INDIA LIMITED",
+    "Sub: Transcripts of the press conference and earnings call conducted after the Meeting of",
+    "Board of directors on October 23, 2026",
+    "Please find enclosed the transcripts of the press conference and earnings call conducted after the Board"
+  ],
+  "management_commentary": [
+    "We did call out an impact of large deals with a",
+    "European manufacturing client, where we did not pursue the deal because it did not meet our return",
+    "So, both of that put together impacted our overall growth guidance by 2% or continues",
+    "And it should be always seen in that context.",
+    "So, we are very conscious about what we are hiring and hiring the right talent to meet the right",
+    "And if you are hiring at a higher cost, automatically -- generally, it reflects in the pricing."
+  ],
+  "guidance": [
+    "So, both of that put together impacted our overall growth guidance by 2% or continues"
+  ],
+  "segment_performance": [],
+  "key_metrics": [],
+  "notable_qa": [],
+  "risks": [],
+  "grounding": {
+    "overall_sentiment": "Constructive",
+    "guidance_tone": "Stable",
+    "grounding_note": "Heuristically extracted and grounded directly in transcript speaker excerpts."
+  }
+}

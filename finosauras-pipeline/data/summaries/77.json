@@ -1,0 +1,33 @@
+{
+  "company": "Sun Pharmaceutical Industries Limited",
+  "scrip_code": "524715",
+  "nse_symbol": "SUNPHARMA",
+  "quarter": "",
+  "call_date": "2026-02-04",
+  "source": "NSE",
+  "source_url": "https://nsearchives.nseindia.in/corporate/SUNPHARMA456_04022026194259_IntimationSE20260204EarningsCallTranscriptQ3FY26_Signed.pdf",
+  "tldr": [
+    "Sun Pharmaceutical Industries Limited",
+    "Western Express Highway,  Goregaon (E),",
+    "Tel.: (91-22)  4324 4324 Fax.: (91-22) 4324 4343",
+    "Email: secretarial@sunpharma.com"
+  ],
+  "management_commentary": [
+    "Corporate Office : Sun House, 201 B/1, Western Express Highway, Goregaon (E), Mumbai - 400063",
+    "For further updates and specific queries, please visit www.sunpharma.com or feel free to contact",
+    "Abhishek Sharma, +91 22 43242929, abhi.sharma@sunpharma.com, Gaurav Chugh, +91 22 43245373, gaurav.chugh@sunpharma.com,",
+    "We continue to invest in building a R&D pipeline for both the global generics and the innovative medicines",
+    "Richard Ashcroft: I think the position of UNLOXCYT in the market is very clear and very crisp. What it really",
+    "offers is balance between efficacy and tolerability. So UNLOXCYT works three ways. It restores adaptive"
+  ],
+  "guidance": [],
+  "segment_performance": [],
+  "key_metrics": [],
+  "notable_qa": [],
+  "risks": [],
+  "grounding": {
+    "overall_sentiment": "Constructive",
+    "guidance_tone": "Not Provided",
+    "grounding_note": "Heuristically extracted and grounded directly in transcript speaker excerpts."
+  }
+}

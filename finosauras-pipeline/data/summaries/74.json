@@ -1,0 +1,33 @@
+{
+  "company": "Sun Pharmaceutical Industries Limited",
+  "scrip_code": "524715",
+  "nse_symbol": "SUNPHARMA",
+  "quarter": "",
+  "call_date": "2026-05-05",
+  "source": "NSE",
+  "source_url": "https://nsearchives.nseindia.in/corporate/SUNPHARMA456_05052026231639_IntimationSE20260505OrganonAcquisitionTranscript_Signed.pdf",
+  "tldr": [
+    "Sun Pharmaceutical Industries Limited",
+    "Western Express Highway,  Goregaon (E),",
+    "Tel.: (91-22)  4324 4324 Fax.: (91-22) 4324 4343",
+    "Email: secretarial@sunpharma.com"
+  ],
+  "management_commentary": [
+    "Corporate Office : Sun House, 201 B/1, Western Express Highway, Goregaon (E), Mumbai - 400063",
+    "For further updates and specific queries, please visit www.sunpharma.com or feel free to contact",
+    "Abhishek Sharma, +91 22 43242929, abhi.sharma@sunpharma.com, Gaurav Chugh, +91 22 43245373, gaurav.chugh@sunpharma.com,",
+    "we can accelerate the growth of Organon's portfolio given a large market potential across therapy areas like",
+    "Corporate Office : Sun House, 201 B/1, Western Express Highway, Goregaon (E), Mumbai - 400063",
+    "For further updates and specific queries, please visit www.sunpharma.com or feel free to contact"
+  ],
+  "guidance": [],
+  "segment_performance": [],
+  "key_metrics": [],
+  "notable_qa": [],
+  "risks": [],
+  "grounding": {
+    "overall_sentiment": "Constructive",
+    "guidance_tone": "Not Provided",
+    "grounding_note": "Heuristically extracted and grounded directly in transcript speaker excerpts."
+  }
+}

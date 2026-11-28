@@ -1,0 +1,26 @@
+{
+  "company": "Hindustan Unilever Limited",
+  "scrip_code": "500696",
+  "nse_symbol": "HINDUNILVR",
+  "quarter": "",
+  "call_date": "2026-10-28",
+  "source": "NSE",
+  "source_url": "https://nsearchives.nseindia.in/corporate/HINDUNILVR_28102026094216_SEintimationIPSigned.pdf",
+  "tldr": [
+    "Sub: Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure",
+    "Requirements) Regulations, 2015",
+    "Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements)",
+    "Regulations, 2015, we are enclosing herewith a copy of the Investor Presentation on the Unaudited"
+  ],
+  "management_commentary": [],
+  "guidance": [],
+  "segment_performance": [],
+  "key_metrics": [],
+  "notable_qa": [],
+  "risks": [],
+  "grounding": {
+    "overall_sentiment": "Constructive",
+    "guidance_tone": "Not Provided",
+    "grounding_note": "Heuristically extracted and grounded directly in transcript speaker excerpts."
+  }
+}

@@ -1,0 +1,49 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environment Variables & Secrets (CRITICAL: Never commit .env)
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+**/data/finosauras.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Virtual Environments
+.venv/
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# IDE & Editor Settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Test & Coverage artifacts
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# Extracted interim processed texts
+finosauras-pipeline/data/processed/*.txt
+data/processed/*.txt
+
+# Keep sample raw PDFs and summaries
+!finosauras-pipeline/data/raw/*.pdf
+!finosauras-pipeline/data/summaries/*.json
+!finosauras-pipeline/data/summaries/*.md

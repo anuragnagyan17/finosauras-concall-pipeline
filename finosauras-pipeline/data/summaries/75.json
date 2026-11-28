@@ -1,0 +1,31 @@
+{
+  "company": "Sun Pharmaceutical Industries Limited",
+  "scrip_code": "524715",
+  "nse_symbol": "SUNPHARMA",
+  "quarter": "",
+  "call_date": "2026-04-27",
+  "source": "NSE",
+  "source_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_27042026063242_SEintimationforInvestorpresentation.pdf",
+  "tldr": [
+    "Sun Pharmaceutical Industries Limited",
+    "Western Express Highway, Goregaon (E),",
+    "Mumbai – 400 063, Maharashtra, INDIA.",
+    "Email: secretarial@sunpharma.com"
+  ],
+  "management_commentary": [
+    "Innovative Medicines: Organon strengthens Sun’s presence in innovation",
+    "space, with addition of Women’s Health as a new pillar",
+    "Established Brands: Opportunity to use Sun’s BGx playbook to",
+    "Leading global player in Established Brands/ Branded Gx segment"
+  ],
+  "guidance": [],
+  "segment_performance": [],
+  "key_metrics": [],
+  "notable_qa": [],
+  "risks": [],
+  "grounding": {
+    "overall_sentiment": "Constructive",
+    "guidance_tone": "Not Provided",
+    "grounding_note": "Heuristically extracted and grounded directly in transcript speaker excerpts."
+  }
+}
